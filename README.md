@@ -2,8 +2,6 @@
 
 An end-to-end time-series forecasting pipeline built on the **Kaggle Store Sales – Time Series Forecasting** dataset (**3,000,888** store-family rows from `train.csv` across **54** stores in `stores.csv`). This project covers data ingestion, cleaning, leakage-free feature engineering, chronological train/test splitting, multi-model benchmarking, recursive 30-day forecasting, and executive-ready visualization.
 
-> **Executive Report:** `outputs/reports/Sales_and_Demand_Forecasting_Final_Report.docx`  
-> **Visual Showcase:** See `outputs/figures/` for 8 EDA charts (`01`–`08`) and 6 executive charts (`11`–`16`).
 
 ---
 
@@ -98,7 +96,7 @@ python src\step10_future_forecast.py
 python src\step11_business_charts.py
 ```
 
-> **Windows IDLE Note:** Always launch IDLE from the activated `.venv` prompt (`python -m idlelib.idle`) so it resolves `scikit-learn` and `pandas 2.2.3` instead of the global Python install.
+> **Note for Windows IDLE users:** Launch IDLE from your activated virtual environment (`python -m idlelib.idle`) so it resolves the installed dependencies (`scikit-learn`, `pandas 2.2.3`) instead of the global Python install.
 
 ---
 
