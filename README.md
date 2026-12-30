@@ -25,11 +25,11 @@ An end-to-end time-series forecasting pipeline built on the **Kaggle Store Sales
 sales-demand-forecasting/
 ├── .gitignore
 ├── data/
-│   ├── raw/                  # Untouched Kaggle CSVs (stores.csv, train.csv)
+│   ├── raw/                  # Excluded via .gitignore (Kaggle CSVs: stores.csv, train.csv)
 │   └── processed/            # Cleaned tables, lags, splits, predictions, forecast_output.csv
 ├── outputs/
 │   ├── figures/              # 8 EDA charts (01–08) + 6 executive charts (11–16)
-│   └── reports/              # model_comparison.csv, Sales_and_Demand_Forecasting_Final_Report.docx
+│   └── reports/              # model_comparison.csv
 ├── src/
 │   ├── verify_env.py
 │   ├── step2_dataset_check.py
@@ -96,7 +96,7 @@ python src\step10_future_forecast.py
 python src\step11_business_charts.py
 ```
 
-> **Note for Windows IDLE users:** Launch IDLE from your activated virtual environment (`python -m idlelib.idle`) so it resolves the installed dependencies (`scikit-learn`, `pandas 2.2.3`) instead of the global Python install.
+##Note for Windows IDLE users: Launch IDLE from your activated virtual environment (python -m idlelib.idle) so it resolves the installed dependencies (scikit-learn, pandas 2.2.3) instead of the global Python install.
 
 ---
 
