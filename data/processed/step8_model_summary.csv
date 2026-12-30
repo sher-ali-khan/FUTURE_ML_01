@@ -1,0 +1,6 @@
+model,status,test_rows,features_used
+naive,fitted,331,0
+moving_avg_7,fitted,331,0
+linear_regression,fitted,331,21
+decision_tree,fitted,331,21
+random_forest,fitted,331,21
