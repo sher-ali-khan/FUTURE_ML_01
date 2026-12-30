@@ -47,7 +47,7 @@ sales-demand-forecasting/
 ```
 
 ### Git Hygiene Note
-Keep `.venv/` out of version control, and check Kaggle competition/dataset terms before committing `data/raw/` CSVs. Committed outputs (`data/processed/forecast_output.csv`, `outputs/reports/model_comparison.csv`, and `outputs/figures/`) make the repository immediately verifiable for reviewers.
+Git Hygiene Note: Keep .venv/ and large raw files (data/raw/train.csv) out of version control, and check Kaggle competition/dataset terms before distributing data. Committed artifacts (data/processed/forecast_output.csv, outputs/reports/model_comparison.csv, and outputs/figures/) keep the repository immediately verifiable for reviewers.
 
 ---
 
